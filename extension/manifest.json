@@ -12,7 +12,6 @@
   "host_permissions": [
     "*://*.n8n.io/*",
     "*://*.n8n.cloud/*",
-    "*://*.hully.one/*",
     "http://localhost/*",
     "http://127.0.0.1/*"
   ],
@@ -21,7 +20,7 @@
   },
   "content_scripts": [
     {
-      "matches": ["*://*.n8n.io/*", "*://*.n8n.cloud/*", "*://*.hully.one/*", "http://localhost/*"],
+      "matches": ["*://*.n8n.io/*", "*://*.n8n.cloud/*", "http://localhost/*"],
       "js": ["content.js"],
       "run_at": "document_idle"
     }
